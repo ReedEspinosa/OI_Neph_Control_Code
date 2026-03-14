@@ -1,0 +1,51 @@
+# Each command must be on a new line
+# Use the following format: "Command <spcae> <input>"
+# Comments may be written on lines beginning with '#'
+----------LIST OF COMMANDS--------------
+LASER_ON
+LASER_OFF
+LASER_SETCURR <float>
+LASER_SET_PRF <double>
+LASER_DIAGNOSTICS
+
+ACQUIRE_IMAGE
+SHUTDOWN_CAMERA
+SET_EXPOSURE <float> (ms)
+GAIN <int>
+A_DELAY <double> (ps)
+GATE_WIDTH <double> (ps)
+
+REP_RATE <double> (Hz)
+CCD_TEMP <int> (celcius) // T>0
+LC2_RETARDANCE <double> (waves) //port 2
+LC1_ROTATION <double> (degrees) //port 1
+
+//POWER <int> (mW)
+WAIT <int> (ms)
+TAKE_DARK_IMAGE 
+TAKE_NORMAL_IMAGE
+LOOP_INDEF
+
+DEBUG
+-----------------------------------------------------
+INSTRUCTIONS TO RUN:
+
+TO RUN: Naviagte to: C:\Documents and Settings\Jitin\My Documents\Visual Studio 2010\Projects\OI_Neph_Main\Release
+
+Run OI_Neph_Main.exe (shortcut on desktop)
+
+(Note: There are two release folders but choose the one with .exe file and taskfile.txt)
+------------------------------------------------------
+KEY PRESS WHILE LOOPING THROUGH TASK FILE:
+
+- Q OR q: exit from continuing through task file loop
+- 1: In scanmode (default)
+- 0: Not in scanmode
+- w OR W: to stop waiting during WAIT command
+- c or C: Invalid task file item found; ignore and conitnue
+- S OR S: break out from sending '1's to environmental arduino
+-------------------------------------------------------
+
+NOTES:
+
+- Exposure time has to be set in the task file OR the program will throw an error/ Camera won't take picture

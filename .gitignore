@@ -1,0 +1,34 @@
+# Visual Studio build output
+Debug/
+Release/
+*.sdf
+*.suo
+*.user
+*.ncb
+*.aps
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.pch
+ipch/
+.vs/
+
+# Compiled binaries (build outputs — NOT the SDK DLLs committed to this repo)
+*.exe
+*.obj
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Log and data output files
+*.log
+TextFolder/
+ImageFolder/
+RunFolder/
+
+# Taskfile (user-specific, not version controlled; see TASKFILE_EXAMPLE.txt)
+taskfile.txt

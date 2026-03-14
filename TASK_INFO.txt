@@ -1,0 +1,72 @@
+this is old version; GO TO TASKFILE_INFO.TXT
+
+# Each command must be on a new line
+# Use the following format: "Command <spcae> <input>"
+# Comments may be written on lines beginning with '#'
+----------LIST OF COMMANDS--------------
+LASER_ON
+LASER_OFF
+LASER_GETMODE
+LASER_SETMODE <double>
+LASER_WDOG <double>
+LASER_GETCURR
+LASER_SETCURR <float>
+LASER_SETQSW <double>
+LASER_ID
+LASER_DIAGNOSTICS
+INITIALIZE_CAMERA
+ACQUIRE_IMAGE
+SHUTDOWN_CAMERA
+SET_EXPOSURE <float>
+AUTO_EXPOSURE // not implemented
+GAIN <int>
+A_DELAY <double>
+GATE_WIDTH <double>
+REP_RATE <double>
+CCD_TEMP <int>
+LC2_RETARDANCE <double>
+LC1_ROTATION <double>
+POWER <int>
+WAIT <int>
+START_ENV_STREAM
+STOP_ENV_STREAM
+TAKE_DARK_IMAGE
+TAKE_NORMAL_IMAGE
+-BEAM_CORDINATES <int> <int> <int> <int> <int> <int> <int> <int> //not implemented
+LOOP_INDEF
+LASER_STATUS_PS_START
+LASER_STATUS_PS_STOP
+-------------------outdated version below--------------------------------
+## EXPOSE -- Automatically adjusts exposure time 
+# SET_EXPOSURE <exposure (ms)>
+## AUTO_EXPOSURE 
+## x = count (pixels > 63,000)
+## (IF x >  THEN new exposure = old exposure / 2) pimagearray cordinates 
+## if x = top 10 percentile
+## new_exposure = (30,000/ x) old_exposure
+# GAIN 
+# A_DELAY <ps>
+# GATE_WIDTH <ps>
+# REP_RATE <Hz>
+# CCD_TEMP <Celcius> // T >= 0
+# LC2_RETARDANCE <waves> // port 2
+# LC1_ROTATION <degrees> //port 1
+## POWER <power (mW)>
+# WAIT <time (seconds)>
+# START_LJ_STREAM
+# STOP_LJ_STREAM 
+# START_ENV_STREAM
+# STOP_ENV_STREAM
+# START_GAL_STREAM
+# STOP_GAL_STREAM
+# LOOP_INDEF
+# BEAM_CORDINATES 5 5 10 11 20 20 30 35
+
+
+
+
+
+.h file
+
+A_WIDTH = 
+
